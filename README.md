@@ -107,3 +107,7 @@ Bu siber-kozmik yapıtın tasarımcısı ve dalga fonksiyonlarının koordinatö
 <p align="center">
   © 2026 - Tılsım-ı Hendese: Gerçekliğin Yeniden İnşası
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
